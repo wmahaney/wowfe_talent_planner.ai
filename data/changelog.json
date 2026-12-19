@@ -1,5 +1,170 @@
 [
  {
+  "date": "2026-12-19",
+  "classes": {
+   "warrior": [
+    "cost of Arms / Spearing Strike: 15 Rage | Melee Range | Instant | 20 sec cooldown | Requires Battle Stance -> Melee Range | Instant | 20 sec cooldown | Requires Battle Stance",
+    "text changed: Arms / Spearing Strike",
+    "text changed: Fury / Enrage"
+   ],
+   "paladin": [
+    "cost of Holy / Light's Vigil: 730 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown -> 584 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown",
+    "cost of Holy / Oath of Light: 8% of base mana | 40 yd range | Instant -> 40 yd range | Instant",
+    "text changed: Holy / Holy Shock",
+    "text changed: Holy / Illumination",
+    "text changed: Holy / Infusion of Light",
+    "text changed: Holy / Oath of Light"
+   ],
+   "priest": [
+    "text changed: Discipline / Penance",
+    "text changed: Discipline / Power Infusion",
+    "text changed: Discipline / Soul Warding"
+   ],
+   "shaman": [
+    "cost of Restoration / Riptide: 150 Mana | 40 yd range | Instant | 12 sec cooldown -> 150 Mana | 40 yd range | Instant | 8 sec cooldown",
+    "text changed: Restoration / Mana Tide Totem",
+    "text changed: Restoration / Purification",
+    "text changed: Restoration / Riptide",
+    "text changed: Restoration / Tidal Focus"
+   ]
+  },
+  "changes": {
+   "warrior": [
+    {
+     "tree": "Arms",
+     "name": "Spearing Strike",
+     "kind": "cost",
+     "from": "15 Rage | Melee Range | Instant | 20 sec cooldown | Requires Battle Stance",
+     "to": "Melee Range | Instant | 20 sec cooldown | Requires Battle Stance"
+    },
+    {
+     "tree": "Arms",
+     "name": "Spearing Strike",
+     "kind": "text",
+     "from": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+     "to": "A brutal attack that deals 75% weapon damage and generates 15 Rage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage absorb. Mounted targets are dismounted."
+    },
+    {
+     "tree": "Fury",
+     "name": "Enrage",
+     "kind": "text",
+     "from": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+     "to": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage for 12 sec after being the victim of a critical strike."
+    }
+   ],
+   "paladin": [
+    {
+     "tree": "Holy",
+     "name": "Holy Shock",
+     "kind": "text",
+     "from": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
+     "to": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally."
+    },
+    {
+     "tree": "Holy",
+     "name": "Illumination",
+     "kind": "text",
+     "from": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 50% of the base cost of the spell.",
+     "to": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 70% of the base cost of the spell."
+    },
+    {
+     "tree": "Holy",
+     "name": "Infusion of Light",
+     "kind": "text",
+     "from": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+     "to": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light casts by 1.0 sec for 15 sec."
+    },
+    {
+     "tree": "Holy",
+     "name": "Light's Vigil",
+     "kind": "cost",
+     "from": "730 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown",
+     "to": "584 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown"
+    },
+    {
+     "tree": "Holy",
+     "name": "Oath of Light",
+     "kind": "cost",
+     "from": "8% of base mana | 40 yd range | Instant",
+     "to": "40 yd range | Instant"
+    },
+    {
+     "tree": "Holy",
+     "name": "Oath of Light",
+     "kind": "text",
+     "from": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time.",
+     "to": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 350, and your Holy Shock by up to 600. Only one Oath of Light may be sworn by the Paladin at any one time."
+    }
+   ],
+   "priest": [
+    {
+     "tree": "Discipline",
+     "name": "Penance",
+     "kind": "text",
+     "from": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 133 healing to an ally, instantly and every 1 sec for 2 sec.",
+     "to": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 266 healing to an ally, instantly and every 1 sec for 2 sec."
+    },
+    {
+     "tree": "Discipline",
+     "name": "Power Infusion",
+     "kind": "text",
+     "from": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
+     "to": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec. Always applies to you as well."
+    },
+    {
+     "tree": "Discipline",
+     "name": "Soul Warding",
+     "kind": "text",
+     "from": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
+     "to": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 60%."
+    }
+   ],
+   "shaman": [
+    {
+     "tree": "Restoration",
+     "name": "Mana Tide Totem",
+     "kind": "text",
+     "from": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
+     "to": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards."
+    },
+    {
+     "tree": "Restoration",
+     "name": "Purification",
+     "kind": "text",
+     "from": "Increases the effectiveness of your healing spells by 10%.",
+     "to": "Increases the effectiveness of your healing spells by 10%, and reduces the casting time of your Healing Wave and Chain Heal spells by 0.5 sec."
+    },
+    {
+     "tree": "Restoration",
+     "name": "Riptide",
+     "kind": "cost",
+     "from": "150 Mana | 40 yd range | Instant | 12 sec cooldown",
+     "to": "150 Mana | 40 yd range | Instant | 8 sec cooldown"
+    },
+    {
+     "tree": "Restoration",
+     "name": "Riptide",
+     "kind": "text",
+     "from": "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+     "to": "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%."
+    },
+    {
+     "tree": "Restoration",
+     "name": "Tidal Focus",
+     "kind": "text",
+     "from": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
+     "to": "Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%."
+    }
+   ]
+  },
+  "review": [
+   "shaman: Restoration/Tidal Focus changed text; re-check its curated effect",
+   "shaman: Restoration/Purification changed text; re-check its curated effect",
+   "druid: effect for Balance/Moonfury points at a talent that no longer exists"
+  ],
+  "builds": {}
+ },
+ {
   "date": "2026-12-07",
   "classes": {
    "paladin": [
