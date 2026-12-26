@@ -1,5 +1,222 @@
 [
  {
+  "date": "2026-12-26",
+  "classes": {
+   "warrior": [
+    "cost of Arms / Spearing Strike: 15 Rage | Melee Range | Instant | 20 sec cooldown | Requires Battle Stance -> Melee Range | Instant | 15 sec cooldown | Requires Battle Stance",
+    "max rank of Protection / Iron Will: 5 -> 3",
+    "text changed: Arms / Mortal Strike",
+    "text changed: Arms / Spearing Strike",
+    "text changed: Fury / Enrage",
+    "text changed: Protection / Bastion",
+    "text changed: Protection / Iron Will"
+   ],
+   "paladin": [
+    "cost of Holy / Light's Vigil: 730 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown -> 585 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown",
+    "cost of Holy / Oath of Light: 8% of base mana | 40 yd range | Instant -> 40 yd range | Instant",
+    "text changed: Holy / Holy Shock",
+    "text changed: Holy / Illumination",
+    "text changed: Holy / Infusion of Light",
+    "text changed: Holy / Oath of Light"
+   ],
+   "priest": [
+    "text changed: Discipline / Penance",
+    "text changed: Discipline / Power Infusion",
+    "text changed: Discipline / Soul Warding"
+   ],
+   "shaman": [
+    "cost of Restoration / Riptide: 150 Mana | 40 yd range | Instant | 12 sec cooldown -> 150 Mana | 40 yd range | Instant | 8 sec cooldown",
+    "text changed: Restoration / Mana Tide Totem",
+    "text changed: Restoration / Purification",
+    "text changed: Restoration / Riptide",
+    "text changed: Restoration / Tidal Focus"
+   ],
+   "mage": [
+    "text changed: Frost / Ice Barrier",
+    "text changed: Frost / Winter's Chill"
+   ]
+  },
+  "changes": {
+   "warrior": [
+    {
+     "tree": "Arms",
+     "name": "Mortal Strike",
+     "kind": "text",
+     "from": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+     "to": "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec."
+    },
+    {
+     "tree": "Arms",
+     "name": "Spearing Strike",
+     "kind": "cost",
+     "from": "15 Rage | Melee Range | Instant | 20 sec cooldown | Requires Battle Stance",
+     "to": "Melee Range | Instant | 15 sec cooldown | Requires Battle Stance"
+    },
+    {
+     "tree": "Arms",
+     "name": "Spearing Strike",
+     "kind": "text",
+     "from": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+     "to": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted."
+    },
+    {
+     "tree": "Fury",
+     "name": "Enrage",
+     "kind": "text",
+     "from": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+     "to": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec."
+    },
+    {
+     "tree": "Protection",
+     "name": "Bastion",
+     "kind": "text",
+     "from": "Increases all damage you deal by 10% while a shield is equipped.",
+     "to": "Increases all Physical damage you deal by 10% while a shield is equipped."
+    },
+    {
+     "tree": "Protection",
+     "name": "Iron Will",
+     "kind": "ranks",
+     "from": 5,
+     "to": 3
+    },
+    {
+     "tree": "Protection",
+     "name": "Iron Will",
+     "kind": "text",
+     "from": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
+     "to": "Reduces the duration of Stun and Fear effects inflicted on you by 15%."
+    }
+   ],
+   "paladin": [
+    {
+     "tree": "Holy",
+     "name": "Holy Shock",
+     "kind": "text",
+     "from": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 132 to 142 healing to an ally.",
+     "to": "Blasts the target with Holy energy, causing 129 to 139 Holy damage to an enemy, or 264 to 284 healing to an ally."
+    },
+    {
+     "tree": "Holy",
+     "name": "Illumination",
+     "kind": "text",
+     "from": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 50% of the base cost of the spell.",
+     "to": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 70% of the base cost of the spell."
+    },
+    {
+     "tree": "Holy",
+     "name": "Infusion of Light",
+     "kind": "text",
+     "from": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+     "to": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec."
+    },
+    {
+     "tree": "Holy",
+     "name": "Light's Vigil",
+     "kind": "cost",
+     "from": "730 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown",
+     "to": "585 Mana | 40 yd range | 1.5 sec cast | 6 sec cooldown"
+    },
+    {
+     "tree": "Holy",
+     "name": "Oath of Light",
+     "kind": "cost",
+     "from": "8% of base mana | 40 yd range | Instant",
+     "to": "40 yd range | Instant"
+    },
+    {
+     "tree": "Holy",
+     "name": "Oath of Light",
+     "kind": "text",
+     "from": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time.",
+     "to": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 350, and your Holy Shock by up to 600. Only one Oath of Light may be sworn by the Paladin at any one time."
+    }
+   ],
+   "priest": [
+    {
+     "tree": "Discipline",
+     "name": "Penance",
+     "kind": "text",
+     "from": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 133 healing to an ally, instantly and every 1 sec for 2 sec.",
+     "to": "Launches a volley of holy light at the target, causing 44 Holy damage to an enemy, or 259 healing to an ally, instantly and every 1 sec for 2 sec."
+    },
+    {
+     "tree": "Discipline",
+     "name": "Power Infusion",
+     "kind": "text",
+     "from": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
+     "to": "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec."
+    },
+    {
+     "tree": "Discipline",
+     "name": "Soul Warding",
+     "kind": "text",
+     "from": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
+     "to": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 60%."
+    }
+   ],
+   "shaman": [
+    {
+     "tree": "Restoration",
+     "name": "Mana Tide Totem",
+     "kind": "text",
+     "from": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
+     "to": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards."
+    },
+    {
+     "tree": "Restoration",
+     "name": "Purification",
+     "kind": "text",
+     "from": "Increases the effectiveness of your healing spells by 10%.",
+     "to": "Increases the effectiveness of your healing spells by 10% and reduces the cast time of Healing Wave and Chain Heal by 0.5 sec."
+    },
+    {
+     "tree": "Restoration",
+     "name": "Riptide",
+     "kind": "cost",
+     "from": "150 Mana | 40 yd range | Instant | 12 sec cooldown",
+     "to": "150 Mana | 40 yd range | Instant | 8 sec cooldown"
+    },
+    {
+     "tree": "Restoration",
+     "name": "Riptide",
+     "kind": "text",
+     "from": "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+     "to": "Heals a friendly target for 445 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%."
+    },
+    {
+     "tree": "Restoration",
+     "name": "Tidal Focus",
+     "kind": "text",
+     "from": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
+     "to": "Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%."
+    }
+   ],
+   "mage": [
+    {
+     "tree": "Frost",
+     "name": "Ice Barrier",
+     "kind": "text",
+     "from": "Shield yourself, absorbing 447 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+     "to": "Shield yourself, absorbing 537 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage."
+    },
+    {
+     "tree": "Frost",
+     "name": "Winter's Chill",
+     "kind": "text",
+     "from": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+     "to": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times."
+    }
+   ]
+  },
+  "review": [
+   "shaman: Restoration/Tidal Focus changed text; re-check its curated effect",
+   "shaman: Restoration/Purification changed text; re-check its curated effect",
+   "druid: effect for Balance/Moonfury points at a talent that no longer exists"
+  ],
+  "builds": {}
+ },
+ {
   "date": "2026-12-07",
   "classes": {
    "paladin": [
